@@ -1,10 +1,10 @@
 # EduGeyser
 
-EduGeyser lets Minecraft: Education Edition players join Minecraft: Java Edition servers, alongside Bedrock Edition players. It is a fork of Geyser, with a matching Floodgate fork and the libraries that make Microsoft's NetherNet transport work.
+EduGeyser lets Minecraft: Education Edition players join Minecraft: Java Edition servers, alongside Bedrock Edition players. It's a fork of Geyser, with a matching Floodgate fork and the libraries that make Microsoft's NetherNet transport work.
 
 - Website and documentation: https://edugeyser.org
 - Download: https://edugeyser.org/download
-- Setup guide: https://edugeyser.org/wiki/geyser/education/setup
+- Setup guide: https://edugeyser.org/wiki/geyser/setup
 - Discord: https://edugeyser.org/discord
 
 ## Where to start
@@ -20,7 +20,6 @@ EduGeyser lets Minecraft: Education Edition players join Minecraft: Java Edition
 
 | Repository | What it is |
 |------------|------------|
-| [Geyser-Education-Extension](https://github.com/EduGeyser/Geyser-Education-Extension) | The education extension bundled inside EduGeyser |
 | [EduGeyser-Signing-Relay](https://github.com/EduGeyser/EduGeyser-Signing-Relay) | Skin signing service for Education player skins |
 | [NetworkM](https://github.com/EduGeyser/NetworkM) | RakNet and NetherNet transports, a fork of CloudburstMC Network |
 | [webrtc-java](https://github.com/EduGeyser/webrtc-java) | WebRTC binding for NetherNet, a data-channel-only fork of devopvoid's webrtc-java |
