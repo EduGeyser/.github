@@ -2,6 +2,9 @@
 
 EduGeyser lets Minecraft: Education Edition players join Minecraft: Java Edition servers, alongside Bedrock Edition players. It's a fork of Geyser, with a matching Floodgate fork and the libraries that make Microsoft's NetherNet transport work.
 
+> [!WARNING]
+> The repositories here aren't made by GeyserMC. EduGeyser is an independent fork of Geyser and isn't affiliated with GeyserMC or Microsoft. Please don't ask GeyserMC for help with EduGeyser, because they can't help you. Ask on the [EduGeyser Discord](https://edugeyser.org/discord) instead.
+
 - Website and documentation: https://edugeyser.org
 - Download: https://edugeyser.org/download
 - Setup guide: https://edugeyser.org/wiki/geyser/setup
